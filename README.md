@@ -4,12 +4,13 @@
     <img src="./assets/profile-intro-rotation.svg" width="800" alt="Serein1t · Python, JavaScript, LLM integration, and computer vision">
   </picture>
   <p><strong>AI Teacher · Software Developer</strong><br>
-    Graduate of The Education University of Hong Kong<br>
-    Former part-time computer science tutor in Hong Kong</p>
-  <details>
-    <summary>Courses I tutored</summary>
-    <p>Courses included Computer Organisation, Communication Systems, Data Structures and Algorithms, and Programming for Data Science.</p>
-  </details>
+    Graduate of The Education University of Hong Kong</p>
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/profile-skills-still.svg">
+    <img src="./assets/profile-skills-motion.svg" width="510" alt="Skills: Python, JavaScript, LLM integration, and computer vision">
+  </picture>
+  <p>I teach AI and build software with Python and JavaScript. My projects range from a Windows lesson-prep app that works with local and cloud AI models to a web app for job seekers. I also work on computer vision projects.</p>
+  <p>I previously worked as a part-time computer science tutor in Hong Kong, helping students with courses including Computer Organisation, Communication Systems, Data Structures and Algorithms, and Programming for Data Science.</p>
 </div>
 
 ## Projects

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="510" height="32" viewBox="0 0 510 32" role="img" aria-label="Python, JavaScript, LLM integration and computer vision">
+  <style>
+    :root { --label:#344359; --accent:#087968; --track:#c9d5de; }
+    text { fill:var(--label); font:600 13px system-ui,-apple-system,"Segoe UI",sans-serif; text-anchor:middle; }
+    .rail { fill:none; stroke:var(--track); }
+    .sweep { fill:none; stroke:url(#light); stroke-width:2; stroke-linecap:round; }
+    .point { fill:var(--accent); }
+    @media (prefers-color-scheme:dark) {
+      :root { --label:#cddae8; --accent:#66e6ca; --track:#3c4e63; }
+    }
+    .sweep { stroke-dasharray:1; animation:arrive 1.6s cubic-bezier(.2,.7,.3,1) both; }
+    .skill { animation:reveal .7s ease-out both; }
+    .second { animation-delay:.23s; }
+    .third { animation-delay:.47s; }
+    .fourth { animation-delay:.71s; }
+    @keyframes arrive { from { stroke-dashoffset:1; } to { stroke-dashoffset:0; } }
+    @keyframes reveal { from { opacity:.45; transform:translateY(3px); } to { opacity:1; transform:translateY(0); } }
+    @media (prefers-reduced-motion:reduce) { .skill,.sweep { animation:none; } }
+  </style>
+  <defs><linearGradient id="light" x1="0%" x2="100%" y1="0%" y2="0%">
+    <stop offset="0%" stop-color="#18875e" stop-opacity="0"/>
+    <stop offset="26%" stop-color="#18875e" stop-opacity=".7"/>
+    <stop offset="74%" stop-color="#278cbb" stop-opacity=".72"/>
+    <stop offset="100%" stop-color="#278cbb" stop-opacity="0"/>
+  </linearGradient></defs>
+  <path d="M7 26h496" class="rail"/>
+  <path d="M7 26h496" class="sweep" pathLength="1"/>
+  <g class="skill"><text x="58" y="15">Python</text><circle cx="58" cy="26" r="2.4" class="point"/></g>
+  <g class="skill second"><text x="169" y="15">JavaScript</text><circle cx="169" cy="26" r="2.4" class="point"/></g>
+  <g class="skill third"><text x="296" y="15">LLM Integration</text><circle cx="296" cy="26" r="2.4" class="point"/></g>
+  <g class="skill fourth"><text x="438" y="15">Computer Vision</text><circle cx="438" cy="26" r="2.4" class="point"/></g>
+</svg>
