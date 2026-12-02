@@ -37,3 +37,14 @@
 
 - **[StarLink Pro](https://github.com/syt1126/StarLink-Pro-app)** · 观测控制台用 Astrometry.net 解析星图，通过 UDP 把目标坐标发送给 [M5Stack 双轴控制器](https://github.com/syt1126/StarLink_pro)。
 - **[Bird Recognizer](https://github.com/syt1126/Bird-Recognizer)** · 用 YOLOv8 识别六种常见鸟类，在 Gradio 网页上标出位置和置信度。
+
+## 技术栈
+
+| 方向 | 技术 | 项目应用 |
+| --- | --- | --- |
+| AI 与计算机视觉 | `Python` `llama.cpp` `LLM API` `YOLOv8` `OpenCV` `Gradio` `Hugging Face Spaces` | Lecture Studio 接入本机模型和云端接口。Bird Recognizer 完成识别、图像标注和网页演示。 |
+| Web 与桌面应用 | `JavaScript` `HTML` `CSS` `Node.js` `Supabase` `Capacitor` `C#` `WebView2` | HK Copilot 的 Web、数据和移动端封装。Lecture Studio 的 Windows 桌面界面。 |
+| 游戏与交互 | `Unity` `C#` | Campus Engineer 的传感器模拟、规则实验和 3D 场景交互。 |
+| 硬件与通信 | `Flet` `asyncio` `ESP32 / M5Stack` `MicroPython / UiFlow` `UDP` | StarLink Pro 的观测界面、异步星图处理和双轴控制。 |
+
+**也用过**　`C` `C++` `SQL` · `Blender` `3ds Max` `Premiere Pro`
