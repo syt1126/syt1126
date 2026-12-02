@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="122" viewBox="0 0 800 122" role="img" aria-labelledby="title summary">
+  <title id="title">Serein1t</title>
+  <desc id="summary">Green and blue typing animation cycling through Serein1t and selected projects.</desc>
+  <style>
+    text { font-family:"Cascadia Mono",Consolas,"Liberation Mono",monospace; text-anchor:middle; }
+    .intro { fill:#008445; font-size:34px; font-weight:650; }
+    .projects { fill:#0075a3; font-size:28px; }
+    .item { opacity:0; animation:show 12s linear infinite; }
+    .item-1 { animation-delay:-8s; }
+    .item-2 { animation-delay:-4s; }
+    .typing { clip-path:inset(0); animation:type 4s steps(var(--steps),end) infinite; }
+    .item-1 .typing { animation-delay:-8s; }
+    .item-2 .typing { animation-delay:-4s; }
+    @keyframes show { 0%,32.9%{opacity:1} 33%,100%{opacity:0} }
+    @keyframes type { 0%{clip-path:inset(0 100% 0 0)} 48%,85%{clip-path:inset(0)} 100%{clip-path:inset(0 100% 0 0)} }
+    @media (prefers-color-scheme:dark) {
+      .intro { fill:#00ff63; }
+      .projects { fill:#43c7fa; }
+    }
+    @media (prefers-reduced-motion:reduce) {
+      .item,.typing { animation:none; }
+      .intro .item-1,.projects .item-0 { opacity:1; }
+    }
+  </style>
+  <g class="intro" transform="translate(400 0)">
+    <g class="item item-0"><text class="typing" y="43" style="--steps:9">$_ whoami</text></g>
+    <g class="item item-1"><text class="typing" y="43" style="--steps:8">Serein1t</text></g>
+    <g class="item item-2"><text class="typing" y="43" style="--steps:14">$_ ls projects</text></g>
+  </g>
+  <g class="projects" transform="translate(400 0)">
+    <g class="item item-0"><text class="typing" y="99" style="--steps:32">Lecture Studio · Campus Engineer</text></g>
+    <g class="item item-1"><text class="typing" y="99" style="--steps:25">HK Copilot · StarLink Pro</text></g>
+    <g class="item item-2"><text class="typing" y="99" style="--steps:33">Bird Recognizer · Computer Vision</text></g>
+  </g>
+</svg>

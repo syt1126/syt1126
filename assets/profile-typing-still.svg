@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="122" viewBox="0 0 800 122" role="img" aria-label="Serein1t · Projects">
+  <style>
+    text { font-family:"Cascadia Mono",Consolas,"Liberation Mono",monospace; text-anchor:middle; }
+    .intro { fill:#008445; font-size:34px; font-weight:650; }
+    .projects { fill:#0075a3; font-size:28px; }
+    @media (prefers-color-scheme:dark) {
+      .intro { fill:#00ff63; }
+      .projects { fill:#43c7fa; }
+    }
+  </style>
+  <text class="intro" x="400" y="43">Serein1t</text>
+  <text class="projects" x="400" y="99">Lecture Studio · Campus Engineer</text>
+</svg>
