@@ -3,8 +3,11 @@
     <source media="(prefers-reduced-motion: reduce)" srcset="./assets/profile-intro-still.svg">
     <img src="./assets/profile-intro.svg" width="800" alt="Serein1t · Education Software and AI Applications">
   </picture>
-  <p><strong>I currently teach AI.</strong><br>
+  <p><strong>AI Teacher · Software Developer</strong><br>
     I graduated from The Education University of Hong Kong.</p>
+  <p><strong>Skills</strong> · Python, JavaScript, LLM integration, and computer vision.<br>
+    <strong>Experience</strong> · I teach AI and have tutored students in programming, SQL, and computer organization.</p>
+  <p>I’ve also built a Windows lesson-prep app with local and cloud models and released a web beta for job seekers.</p>
 </div>
 
 ## Projects
