@@ -20,10 +20,18 @@
 
 ## 技术栈
 
-| 方向 | 用到的技术 |
-| --- | --- |
-| AI 与计算机视觉 | `Python` `llama.cpp` `LLM API` `YOLOv8` `OpenCV` `Gradio` |
-| Web 与客户端 | `HTML` `CSS` `JavaScript` `Node.js` `Supabase` `Capacitor` `C#` `WebView2` |
-| 硬件与通信 | `Flet` `asyncio` `M5Stack` `MicroPython` `UDP` |
+**AI 与计算机视觉**
 
-也用过 `C` `C++` `SQL` · `Unity` `Blender` `3ds Max` `Premiere Pro`
+![Python、llama.cpp、LLM API、YOLOv8、OpenCV、Gradio](./assets/tech-ai.svg)
+
+**Web 与客户端**
+
+![HTML、CSS、JavaScript、Node.js、Supabase、Capacitor、C#、WebView2](./assets/tech-app.svg)
+
+**硬件与通信**
+
+![Flet、asyncio、M5Stack、MicroPython、UDP](./assets/tech-hardware.svg)
+
+**其他语言与工具**
+
+![C、C++、SQL、Unity、Blender、3ds Max、Premiere Pro](./assets/tech-tools.svg)
