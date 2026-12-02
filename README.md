@@ -10,8 +10,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/project-motion-still.svg">
-    <img src="./assets/project-motion.svg" width="800" alt="Lecture Studio 从课件到讲稿；Campus Engineer 读取传感器；HK Copilot 搜索、筛选和跟进职位">
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/workflow-traces-still.svg">
+    <img src="./assets/workflow-traces.svg" width="660" alt="Lecture Studio 从课件到讲稿；Campus Engineer 读取传感器；HK Copilot 搜索、筛选和跟进职位">
   </picture>
 </p>
 
