@@ -1,90 +1,31 @@
+![Yitao Song · 计算机教学与教育产品开发](assets/profile-cover.jpg)
 
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=28&pause=1500&color=00FF41&center=true&vCenter=true&width=850&height=120&lines=%3E_+root%40serein1t%3A~%24+whoami;AI+Architect+%26+Astro-Hardware+Engineer;%3E_+root%40serein1t%3A~%24+.%2Fboot_sequence.sh;%5BOK%5D+Neural+Core+%26+3D+Engines+Online..." alt="Hacker Terminal" />
+# 宋逸涛 · Yitao Song
 
-</div>
+我教计算机，也做备课工具和可以在课堂里玩的软件。在天津的职校教 C 语言时，我常让学生先猜程序的输出，再逐行执行，找出结果从哪一步开始和预想不同。后来在香港做小班和一对一辅导，我把这个方法带进了 SQL、数据结构和计算机组成的课堂。
 
-<div align="center">
-**AI Algorithm Architect 🧠 | Edge Computing/IoT ⚙️ | Digital Reality Creator 🎨**
-</div>
+毕业于香港教育大学，获人工智能与教育科技理学硕士学位。本科就读于天津职业技术师范大学数字媒体技术（师范）专业，毕业设计是在 Unity 里搭一间能书写白板、播放课件的 VR 教室。
 
+## 给老师备课，也给学生动手
 
-<div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=36BCF5&center=true&vCenter=true&width=800&lines=Building+AI+Agents+%26+LLM+Apps;Exploring+Computer+Vision+%26+ML;Forging+Astro-Hardware+%26+IoT;Rendering+Realities+in+3D+Engines" alt="Typing SVG" />
-</div>
+### Lecture Studio ｜ 教师的备课工作台
 
+拿到一页英文课件，我通常先想：哪个词需要解释？第一句该怎么问？学生答错了，接下来给他看什么？我把这些备课动作做进了 Lecture Studio。老师可以对照原页改讲稿，为同一组课件比较三种讲法，再把教学材料做成可编辑的 PowerPoint。
 
----
+[看一张电影票如何讲清行与列 ↗](https://github.com/syt1126/lecture-studio/blob/main/LectureStudio-产品宣传长图.jpg) · [产品介绍 PDF](https://github.com/syt1126/lecture-studio/blob/main/LectureStudio-8.9.4-产品宣传册.pdf)
 
-### 🚀 About Me
+### Campus Engineer ｜ 一间空教室，为什么还在耗电？
 
-欢迎来到我的数字车间！我是一名专注于**人工智能 (AI)** 与多维技术交叉探索的开发者。从构建基于计算机视觉 (CV) 的自然生态识别系统，到开发高度定制化的 LLM 智能对话引擎，我致力于让冷冰冰的算法拥有感知和理解世界的能力。我不局限于纯软件，更喜欢将 AI 注入物理世界与 3D 引擎，让代码既能思考，也能行动。
-- 🤖 **AI & Algorithms:** 深入探索大语言模型 (LLMs)、LangChain 生态、Hugging Face 开源模型，以及定制化对话系统开发 (Serein1t Chatbot)。
-- 👁️ **Currently working on (CV):** 基于计算机视觉的自然生态图像分类系统 (**Bird-Recognizer**)。
-- 🔭 **Currently working on (Astro):** 融合了 AI 盲解星图 (Plate Solving) 与轨道理算的跨平台天文中控系统 (**StarLink Pro**)。
-- 🌱 **Currently learning:** AI Agent 架构、AI 与 3D 渲染引擎 (Unity/Blender) 的自动化结合，以及边缘计算 (Edge AI)。
-- ⚡ **Fun fact:** 我坚信代码不仅能在云端进行深度学习，能在 3D 空间里渲染梦境，还能驱动物理电机精准指向浩瀚宇宙。 我坚信代码不仅能在云端进行深度学习，能在 3D 空间里渲染梦境，还能驱动物理电机精准指向浩瀚宇宙。
----
+学生走进一座虚拟的香港校园，读传感器、改控制规则，再用反例检查自己的方案。比如，“离开教室就关掉一切”能省电，但这条规则在所有情境下都成立吗？这个 Unity / C# 样章把验证过程留给玩家，也让老师能看到学生做过哪些实验。
 
-### 🛠️ Tech Stack & Arsenal
+[![Campus Engineer 实机画面，点击进入项目](https://raw.githubusercontent.com/syt1126/campus-engineer/main/docs/media/classroom-gameplay.png)](https://github.com/syt1126/campus-engineer)
 
+[下载 Windows 试玩版](https://github.com/syt1126/campus-engineer/blob/main/downloads/CampusEngineer-Windows-v0.3-public.zip) · [阅读教学设计](https://github.com/syt1126/campus-engineer/blob/main/docs/DESIGN.md)
 
-<div align="center">
+## 从图像到硬件
 
-**Languages**
-<br>
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-<br>
+**StarLink Pro**　拍下一片星空，能否让设备知道它指向哪里？我用 Python 和 Flet 做观测控制台，接入 Astrometry.net 做星图盲解，再用 UDP 将目标坐标送到 M5Stack 双轴控制器。[控制台](https://github.com/syt1126/StarLink-Pro-app) · [硬件端](https://github.com/syt1126/StarLink_pro)
 
-**Frameworks & AI Libraries**
-<br>
-![Flet/Flutter](https://img.shields.io/badge/Flet_UI-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![AsyncIO](https://img.shields.io/badge/AsyncIO-red?style=for-the-badge)
-![LangChain](https://img.shields.io/badge/LangChain-121212?style=for-the-badge)
-![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
-<br>
+**Bird Recognizer**　在香港教育大学的课程项目里，我用 YOLOv8 训练了一个六类鸟类识别模型，并通过 Gradio 把它做成网页。上传照片后，可以同时查看鸟的位置、预测类别和置信度。[查看项目](https://github.com/syt1126/Bird-Recognizer)
 
-**Hardware & IoT**
-<br>
-![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
-![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
-![UDP/TCP](https://img.shields.io/badge/Socket_Comm-purple?style=for-the-badge)
-<br>
-
-**Creative & 3D Engines**
-<br>
-![Unity](https://img.shields.io/badge/Unity-100000?style=for-the-badge&logo=unity&logoColor=white)
-![Blender](https://img.shields.io/badge/Blender-E87D0D?style=for-the-badge&logo=blender&logoColor=white)
-![3ds Max](https://img.shields.io/badge/3ds_Max-1CA5B8?style=for-the-badge&logo=autodesk&logoColor=white)
-![Premiere Pro](https://img.shields.io/badge/Premiere_Pro-9999FF?style=for-the-badge&logo=adobe-premiere-pro&logoColor=white)
-
-</div>
-
----
-
-### 🔥 Featured Projects
-
-| 🌌 **Astro-Engineering** | 🤖 **AI & Machine Learning** |
-| :--- | :--- |
-| **[StarLink Pro App](https://github.com/syt1126/StarLink-Pro-app)** <br> 基于 Python/Flet 的天文控制中控台，集成 Astrometry AI 盲解星图与开普勒轨道解析，支持 UDP 遥测下位机。 | **[Bird-Recognizer](https://github.com/syt1126/Bird-Recognizer)** <br> 基于 Python 构建的鸟类视觉识别系统，探索计算机视觉 (CV) 与图像分类算法在实际场景中的应用。 |
-| **[StarLink_pro Hardware](https://github.com/syt1126/StarLink_pro)** <br> 基于 M5Stack 的 Wi-Fi 寻星仪硬件驱动层，解析 UDP 指令并精准控制物理步进电机。 | **[Serein1t Chatbot](https://github.com/syt1126/Serein1t_chatbot)** <br> 个人定制化的 AI 聊天机器人项目，探索高级对话引擎与自动化交互。 |
-
----
-
-### 📊 GitHub Stats
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats-anuraghazra1.vercel.app/api?username=syt1126&theme=tokyonight&show_icons=true&hide_border=true" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats-anuraghazra1.vercel.app/api/top-langs/?username=syt1126&theme=tokyonight&show_icons=true&hide_border=true&layout=compact" alt="Top Languages" />
-</div>
-
-<br>
-
-<div align="center">
-  <i>“To infinity, and beyond.”</i> 🚀
-</div>
-```
-
----
+<sub>教学经历 · 海岛教育计算机科目辅导，面向 HKU SPACE 副学士及香港都会大学本科学生；天津职校信息技术教学实习。</sub>
