@@ -6,7 +6,7 @@
   <p><strong>AI Teacher · Software Developer</strong><br>
     I graduated from The Education University of Hong Kong.</p>
   <p><strong>Skills</strong> · Python, JavaScript, LLM integration, and computer vision.<br>
-    <strong>Experience</strong> · I currently teach AI. I previously worked as a part-time computer science tutor in Hong Kong, supporting students in programming, SQL, and computer organization.</p>
+    <strong>Experience</strong> · I currently teach AI. I previously worked as a part-time computer science tutor in Hong Kong, covering courses such as Computer Organisation, Communication Systems, Data Structures and Algorithms, and Programming for Data Science.</p>
   <p>I’ve also built a Windows lesson-prep app with local and cloud models and released a web beta for job seekers.</p>
 </div>
 
