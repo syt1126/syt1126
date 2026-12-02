@@ -2,6 +2,8 @@
 
 教育产品与软件开发 · 香港教育大学
 
+[打开动态个人主页 ↗](https://syt1126.github.io/)
+
 ## Projects
 
 - **[Lecture Studio](https://github.com/syt1126/lecture-studio)** · 教师备课工具，支持逐页讲稿、讲解思路和可编辑 PowerPoint。
