@@ -3,7 +3,8 @@
     <source media="(prefers-reduced-motion: reduce)" srcset="./assets/profile-intro-still.svg">
     <img src="./assets/profile-intro.svg" width="800" alt="Serein1t · Education Software and AI Applications">
   </picture>
-  <p>Education Software &amp; AI Applications · The Education University of Hong Kong（香港教育大学）</p>
+  <p><strong>I currently teach AI.</strong><br>
+    I graduated from The Education University of Hong Kong.</p>
 </div>
 
 ## Projects
