@@ -8,6 +8,13 @@
 
 ## 代表项目
 
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/project-motion-still.svg">
+    <img src="./assets/project-motion.svg" width="800" alt="Lecture Studio 从课件到讲稿；Campus Engineer 读取传感器；HK Copilot 搜索、筛选和跟进职位">
+  </picture>
+</p>
+
 - **[Lecture Studio](https://github.com/syt1126/lecture-studio)** · 教师备课工具，支持逐页讲稿、讲解思路和可编辑 PowerPoint。
 - **[Campus Engineer](https://github.com/syt1126/campus-engineer)** · Unity / C# 教学游戏，用传感器和反例检验节能方案。
 - **[HK Copilot](https://hk-graduate-copilot-beta.serein1t.chatgpt.site/)** · 面向香港及深圳求职者的职位搜索、筛选与申请准备工具。
